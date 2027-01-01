@@ -6,7 +6,7 @@ Hello! I am Trusha.
 
 I am a CSE student learning programming.
 
-Skills I am Learning
+Skills I am Learning :
 
 - Python
 - SQL
