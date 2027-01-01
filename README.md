@@ -1,18 +1,39 @@
-# Student Management System
+Student Management System 🎓
 
-My first Python + SQL project.
+A Python + SQLite based project for managing student records.
 
-## Technologies
+About Project
+
+This project is created to practice Python programming and SQL database operations.
+
+Technologies Used
+
 - Python
 - SQLite
 - SQL
+- Pydroid 3
 
-## Features
+Features
+
 - Add Student
 - View Students
 - Search Student
 - Update Student
 - Delete Student
+- Exit
 
-## IDE
-Pydroid 3
+Project Structure
+
+- "main.py" – Main Python code
+- "README.md" – Project documentation
+
+How to Run
+
+1. Open Pydroid 3.
+2. Open "main.py".
+3. Press the Run button.
+4. Select an option from the menu.
+
+Author
+
+Created as my Python + SQL learning project.
