@@ -1,30 +1,18 @@
-My-Learning
+# Student Management System
 
-My Coding Learning Journey 🚀
+My first Python + SQL project.
 
-Hello! I am Trusha.
-
-I am a CSE student learning programming and building my technical skills.
-
-Skills I Am Learning
-
+## Technologies
 - Python
+- SQLite
 - SQL
-- Git
-- GitHub
-- Data Structures
 
-My Projects
+## Features
+- Add Student
+- View Students
+- Search Student
+- Update Student
+- Delete Student
 
-- Hello Python Program
-- GitHub Learning Project
-- Git Branch and Merge Practice
-
-My Learning Goals
-
-- Improve my programming skills.
-- Practice coding regularly.
-- Learn Data Science and AI.
-- Become a skilled software developer.
-
-Thanks for visiting my repository! 😊
+## IDE
+Pydroid 3
