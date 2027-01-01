@@ -37,3 +37,11 @@ How to Run
 Author
 
 Created as my Python + SQL learning project.
+
+## Project Output
+
+### Screenshot 1
+![Screenshot 1](s1.jpg)
+
+### Screenshot 2
+![Screenshot 2](s2.jpg)
