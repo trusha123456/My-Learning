@@ -1,12 +1,12 @@
-# My-Learning
-My coding learning journey
-My Learning Journey 🚀
+My-Learning
+
+My Coding Learning Journey 🚀
 
 Hello! I am Trusha.
 
-I am a CSE student learning programming.
+I am a CSE student learning programming and building my technical skills.
 
-Skills I am Learning :
+Skills I Am Learning
 
 - Python
 - SQL
@@ -14,6 +14,17 @@ Skills I am Learning :
 - GitHub
 - Data Structures
 
-My Goal
+My Projects
 
-To become a skilled software developer.
+- Hello Python Program
+- GitHub Learning Project
+- Git Branch and Merge Practice
+
+My Learning Goals
+
+- Improve my programming skills.
+- Practice coding regularly.
+- Learn Data Science and AI.
+- Become a skilled software developer.
+
+Thanks for visiting my repository! 😊
